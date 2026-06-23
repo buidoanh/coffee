@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/brandYellow"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:padding="22dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/register_title"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="@color/brandBlack"
+            android:layout_marginBottom="18dp"/>
+
+        <EditText
+            android:id="@+id/etFullName_reg1"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:hint="@string/fullname_hint"
+            android:textSize="25sp"
+            android:background="@drawable/rounded_edittext"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:inputType="textPersonName"
+            android:textColor="@color/brandBlack"
+            android:layout_marginBottom="12dp"
+            android:autofillHints="name"/>
+
+        <EditText
+            android:id="@+id/etUsername_reg1"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:hint="@string/username_hint"
+            android:textSize="25sp"
+            android:background="@drawable/rounded_edittext"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:inputType="text"
+            android:textColor="@color/brandBlack"
+            android:layout_marginBottom="12dp"
+            android:autofillHints="username"/>
+
+        <EditText
+            android:id="@+id/etEmail_reg1"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:hint="@string/email_hint"
+            android:textSize="25sp"
+            android:background="@drawable/rounded_edittext"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:inputType="textEmailAddress"
+            android:textColor="@color/brandBlack"
+            android:layout_marginBottom="12dp"
+            android:autofillHints="emailAddress"/>
+
+        <EditText
+            android:id="@+id/etPhone_reg1"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:hint="@string/phone_hint"
+            android:textSize="25sp"
+            android:background="@drawable/rounded_edittext"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:inputType="phone"
+            android:textColor="@color/brandBlack"
+            android:layout_marginBottom="12dp"
+            android:autofillHints="phone"/>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginBottom="18dp">
+
+            <EditText
+                android:id="@+id/etPassword_reg1"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="@string/password_hint"
+                android:textSize="25sp"
+                android:background="@drawable/rounded_edittext"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:inputType="textPassword"
+                android:textColor="@color/brandBlack"
+                android:autofillHints="password"/>
+
+            <ImageView
+                android:id="@+id/ivTogglePassword_reg1"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="12dp"
+                android:src="@android:drawable/ic_menu_view"
+                android:contentDescription="@string/toggle_password"/>
+        </RelativeLayout>
+
+        <Button
+            android:id="@+id/btnNext_reg1"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="@string/next_button"
+            android:textSize="25sp"
+            android:background="@android:color/black"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"/>
+    </LinearLayout>
+</ScrollView>

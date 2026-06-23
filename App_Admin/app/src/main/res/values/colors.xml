@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brandYellow">#FFD600</color>
+    <color name="brandBlack">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="pill_yellow">#FFD600</color>
+    <color name="pill_orange">#FFB300</color>
+    <color name="brandPurple">#5C2BD6</color>
+    <color name="grayText">#888888</color>
+    <color name="errorRed">#D32F2F</color>
+</resources>
