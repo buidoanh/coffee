@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="16dp"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <TextView
+        android:id="@+id/tv_detail_code"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mã đơn: 1"
+        android:textStyle="bold"
+        android:textSize="20sp"/>
+
+    <TextView
+        android:id="@+id/tv_detail_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="21-12-2021"
+        android:layout_marginTop="8dp"/>
+
+    <!-- NEW: customer TextView (was missing) -->
+    <TextView
+        android:id="@+id/tv_detail_customer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Khách hàng"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:id="@+id/tv_detail_table"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="B1"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/tv_detail_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ĐÃ THANH TOÁN"
+        android:layout_marginTop="12dp"
+        android:padding="8dp"
+        android:background="@android:color/black"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"/>
+
+    <!-- Recycler: order items -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_order_items"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="12dp"
+        android:layout_weight="1"/>
+
+    <!-- Buttons area -->
+    <Button
+        android:id="@+id/btn_delete_order"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="XÓA ĐƠN"
+        android:layout_marginTop="12dp"
+        android:background="#D32F2F"
+        android:textColor="@android:color/white"/>
+
+</LinearLayout>

@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Thay thế <rect> bằng <path> để vẽ hình chữ nhật bo góc đúng chuẩn vector Android -->
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M6,2h12a4,4 0 0 1 4,4v12a4,4 0 0 1-4,4H6a4,4 0 0 1-4-4V6a4,4 0 0 1 4-4z"/>
+    <path
+        android:fillColor="#000000"
+        android:pathData="M8.7,7.3l4.3,4.3 4.3-4.3 1.4,1.4-4.3,4.3 4.3,4.3-1.4,1.4-4.3-4.3-4.3,4.3-1.4-1.4 4.3-4.3-4.3-4.3z"/>
+</vector>
